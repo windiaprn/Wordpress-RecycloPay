@@ -1,0 +1,838 @@
+# Copyright (C) 2025 pewilliams
+# This file is distributed under the GNU General Public License.
+msgid ""
+msgstr ""
+"Project-Id-Version: Waste Management Firm 1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/waste-management-firm\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-09-03T16:41:30+05:30\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: waste-management-firm\n"
+
+#. Theme Name of the theme
+#: style.css
+#: block-patterns.php:17
+msgid "Waste Management Firm"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://www.ovationthemes.com/products/waste-management-firm"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "This theme is designed to meet the unique needs of any waste management firm looking to build a professional and impactful online presence. Whether your business focuses on recycling services, garbage collection, waste disposal, or environmental management, this theme provides a clean, modern, and eco-friendly design. It highlights your company’s commitment to sustainability, making it easy for visitors to explore your waste treatment solutions, sanitation services, and eco-friendly initiatives. With user-friendly navigation and responsive layouts, your waste management company website will perform seamlessly across all devices. The theme comes with customizable sections to showcase your waste collection services, customer testimonials, and industry certifications. It also supports blog integration, helping your environmental services business share updates on sustainable waste practices and green technology advancements. Built with SEO optimization, this theme ensures your waste management firm ranks well in search results while maintaining a professional and trustworthy appeal. Whether you manage municipal waste services, industrial waste management, or residential garbage collection, this theme gives you all the tools to establish credibility and attract clients. Perfect for building a strong digital identity, it helps your business lead in the growing field of sustainability."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "pewilliams"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://www.ovationthemes.com/"
+msgstr ""
+
+#: patterns/404.php
+msgctxt "Pattern title"
+msgid "Page Not Found"
+msgstr ""
+
+#: patterns/404.php:11
+msgid "404"
+msgstr ""
+
+#: patterns/404.php:15
+msgid "Page not found!"
+msgstr ""
+
+#: patterns/404.php:19
+msgid "Sorry, the page you are looking for does not exist or has been moved."
+msgstr ""
+
+#: patterns/404.php:24
+msgid "Return Home"
+msgstr ""
+
+#: patterns/about-section.php
+msgctxt "Pattern title"
+msgid "About Section"
+msgstr ""
+
+#: patterns/about-section.php:15
+msgid "who we "
+msgstr ""
+
+#: patterns/about-section.php:15
+msgid "are"
+msgstr ""
+
+#: patterns/about-section.php:19
+msgid "Trusted waste management experts with over 15 years of sustainable solutions."
+msgstr ""
+
+#: patterns/about-section.php:32
+msgid "15 +"
+msgstr ""
+
+#: patterns/about-section.php:36
+msgid "years of"
+msgstr ""
+
+#: patterns/about-section.php:36
+msgid "experience"
+msgstr ""
+
+#: patterns/about-section.php:44
+msgid "We are a dedicated waste management company committed to creating cleaner, healthier, and more sustainable communities. With innovative solutions in recycling, waste collection, and eco-friendly practices, we turn everyday waste into valuable resources. Our mission is simple — to protect the environment, conserve resources, and build a greener tomorrow for future generations."
+msgstr ""
+
+#: patterns/archive.php
+msgctxt "Pattern title"
+msgid "Archives"
+msgstr ""
+
+#: patterns/banner.php
+msgctxt "Pattern title"
+msgid "Banner"
+msgstr ""
+
+#: patterns/banner.php:14
+msgid "smart waste solutions for a cleaner tomorrow"
+msgstr ""
+
+#: patterns/banner.php:19
+msgid "learn more"
+msgstr ""
+
+#: patterns/banner.php:28
+msgid "From recycling to responsible disposal, we provide sustainable waste management services that protect communities and the environment."
+msgstr ""
+
+#: patterns/cart.php
+msgctxt "Pattern title"
+msgid "Cart"
+msgstr ""
+
+#: patterns/cart.php:18
+msgid "You may be interested in…"
+msgstr ""
+
+#: patterns/cart.php:74
+msgid "Your cart is currently empty!"
+msgstr ""
+
+#: patterns/cart.php:82
+msgid "New in store"
+msgstr ""
+
+#: patterns/faq-section.php
+msgctxt "Pattern title"
+msgid "FAQ Section"
+msgstr ""
+
+#: patterns/faq-section.php:11
+msgid "frequently asked "
+msgstr ""
+
+#: patterns/faq-section.php:11
+msgid "questions."
+msgstr ""
+
+#: patterns/faq-section.php:15
+msgid "Everything you need to know about our waste management and recycling services."
+msgstr ""
+
+#: patterns/faq-section.php:23
+msgid "1. What types of waste do you collect?"
+msgstr ""
+
+#: patterns/faq-section.php:24
+#: patterns/faq-section.php:30
+#: patterns/faq-section.php:36
+#: patterns/faq-section.php:42
+#: patterns/faq-section.php:52
+#: patterns/faq-section.php:58
+#: patterns/faq-section.php:64
+#: patterns/faq-section.php:70
+msgid "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam."
+msgstr ""
+
+#: patterns/faq-section.php:29
+msgid "2. Do you offer residential and commercial waste?"
+msgstr ""
+
+#: patterns/faq-section.php:35
+msgid "3. How does your recycling process work?"
+msgstr ""
+
+#: patterns/faq-section.php:41
+msgid "4. Can you handle hazardous or electronic waste?"
+msgstr ""
+
+#: patterns/faq-section.php:51
+msgid "5. What areas or communities do you serve?"
+msgstr ""
+
+#: patterns/faq-section.php:57
+msgid "6. How do you ensure eco-friendly waste disposal?"
+msgstr ""
+
+#: patterns/faq-section.php:63
+msgid "7. Do you provide waste bins or containers?"
+msgstr ""
+
+#: patterns/faq-section.php:69
+msgid "8. How can I request a quote for your services?"
+msgstr ""
+
+#: patterns/footer.php
+msgctxt "Pattern title"
+msgid "Footer"
+msgstr ""
+
+#: patterns/footer.php:16
+msgid "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut perspiciatis unde omnis iste ."
+msgstr ""
+
+#: patterns/footer.php:20
+#: patterns/header.php:13
+msgid "+1234567890"
+msgstr ""
+
+#: patterns/footer.php:24
+#: patterns/header.php:19
+msgid "wastemanagement@example.com"
+msgstr ""
+
+#: patterns/footer.php:28
+msgid "123 Green Street, Eco City, Country"
+msgstr ""
+
+#: patterns/footer.php:34
+msgid "quick links"
+msgstr ""
+
+#: patterns/footer.php:39
+msgid "home"
+msgstr ""
+
+#: patterns/footer.php:43
+msgid "about Us"
+msgstr ""
+
+#: patterns/footer.php:47
+#: patterns/footer.php:66
+#: patterns/services-section.php:107
+msgid "services"
+msgstr ""
+
+#: patterns/footer.php:51
+msgid "solutions"
+msgstr ""
+
+#: patterns/footer.php:55
+#: patterns/index-header-image.php:11
+msgid "blog"
+msgstr ""
+
+#: patterns/footer.php:59
+msgid "contact"
+msgstr ""
+
+#: patterns/footer.php:71
+msgid "Residential Waste Collection"
+msgstr ""
+
+#: patterns/footer.php:75
+msgid "Commercial Waste Solutions"
+msgstr ""
+
+#: patterns/footer.php:79
+msgid "Recycling Programs"
+msgstr ""
+
+#: patterns/footer.php:83
+msgid "Hazardous Waste Management"
+msgstr ""
+
+#: patterns/footer.php:87
+msgid "E-Waste Disposal"
+msgstr ""
+
+#: patterns/footer.php:91
+msgid "Composting Solutions"
+msgstr ""
+
+#: patterns/footer.php:98
+msgid "resources"
+msgstr ""
+
+#: patterns/footer.php:107
+msgid "Case Studies"
+msgstr ""
+
+#: patterns/footer.php:111
+msgid "Sustainability Tips"
+msgstr ""
+
+#: patterns/footer.php:115
+msgid "Reports & Guidelines"
+msgstr ""
+
+#: patterns/footer.php:119
+msgid "Careers"
+msgstr ""
+
+#: patterns/footer.php:128
+msgid "Waste Management Firm WordPress Theme Proudly powered by "
+msgstr ""
+
+#: patterns/footer.php:128
+msgid "Ovation Themes"
+msgstr ""
+
+#: patterns/footer.php:128
+msgid "WordPress"
+msgstr ""
+
+#: patterns/header-image.php
+msgctxt "Pattern title"
+msgid "Header Image"
+msgstr ""
+
+#: patterns/header.php
+msgctxt "Pattern title"
+msgid "Header"
+msgstr ""
+
+#: patterns/header.php:25
+msgid "proudly serving communities with 100% eco-friendly waste solutions"
+msgstr ""
+
+#: patterns/header.php:55
+msgid "contact us"
+msgstr ""
+
+#: patterns/index-header-image.php
+msgctxt "Pattern title"
+msgid "Index Header Image"
+msgstr ""
+
+#: patterns/latest-news.php
+msgctxt "Pattern title"
+msgid "Latest News"
+msgstr ""
+
+#: patterns/latest-news.php:11
+msgid "from waste to "
+msgstr ""
+
+#: patterns/latest-news.php:11
+msgid "worth"
+msgstr ""
+
+#: patterns/latest-news.php:15
+msgid "Explore insights, tips, and stories on sustainable waste management and eco-friendly living."
+msgstr ""
+
+#: patterns/more-post.php
+msgctxt "Pattern title"
+msgid "More Post"
+msgstr ""
+
+#: patterns/more-post.php:11
+msgid "More Articles &amp; Posts"
+msgstr ""
+
+#: patterns/page-title.php
+msgctxt "Pattern title"
+msgid "Page Title"
+msgstr ""
+
+#: patterns/search-product.php
+msgctxt "Pattern title"
+msgid "Search Product"
+msgstr ""
+
+#: patterns/search-product.php:42
+msgid "No products were found matching your selection."
+msgstr ""
+
+#: patterns/search.php
+msgctxt "Pattern title"
+msgid "Search"
+msgstr ""
+
+#: patterns/services-section.php
+msgctxt "Pattern title"
+msgid "Services Section"
+msgstr ""
+
+#: patterns/services-section.php:11
+msgid "how we make waste management smarter"
+msgstr ""
+
+#: patterns/services-section.php:15
+msgid "Transforming waste into resources for a sustainable future"
+msgstr ""
+
+#: patterns/services-section.php:20
+msgid "recycling"
+msgstr ""
+
+#: patterns/services-section.php:24
+msgid "waste collection"
+msgstr ""
+
+#: patterns/services-section.php:28
+msgid "eco solutions"
+msgstr ""
+
+#: patterns/services-section.php:34
+msgid "We provide innovative and reliable waste management services, from collection to recycling, ensuring cleaner communities and a greener planet."
+msgstr ""
+
+#: patterns/services-section.php:39
+#: patterns/services-section.php:55
+#: patterns/services-section.php:71
+msgid "discover more"
+msgstr ""
+
+#: patterns/services-section.php:50
+msgid "Our eco-conscious solutions are designed to integrate sustainability into everyday practices, from minimizing waste and safeguarding natural ecosystems."
+msgstr ""
+
+#: patterns/services-section.php:66
+msgid "Through our eco-friendly initiatives, we are committed to reducing the overall carbon footprint by adopting sustainable practices."
+msgstr ""
+
+#: patterns/services-section.php:89
+msgid "industrial"
+msgstr ""
+
+#: patterns/services-section.php:93
+msgid "waste solutions"
+msgstr ""
+
+#: patterns/services-section.php:97
+msgid "We deliver safe and efficient waste collection, treatment, and recycling services tailored for industries of all sizes."
+msgstr ""
+
+#: patterns/services-section.php:103
+msgid "environmental"
+msgstr ""
+
+#: patterns/services-section.php:111
+msgid "Our eco-friendly solutions focus on reducing carbon footprint, promoting recycling, and protecting the environment."
+msgstr ""
+
+#: patterns/sidebar.php
+msgctxt "Pattern title"
+msgid "Sidebar"
+msgstr ""
+
+#: patterns/sidebar.php:12
+msgid "Search"
+msgstr ""
+
+#: patterns/sidebar.php:22
+msgid "Popular Posts"
+msgstr ""
+
+#: patterns/sidebar.php:38
+msgid "Categories"
+msgstr ""
+
+#: patterns/sidebar.php:48
+msgid "Archives"
+msgstr ""
+
+#: patterns/sidebar.php:58
+msgid "Tags"
+msgstr ""
+
+#: patterns/sidebar.php:68
+msgid "Follow Us"
+msgstr ""
+
+#: patterns/single-product.php
+msgctxt "Pattern title"
+msgid "Single Product"
+msgstr ""
+
+#: patterns/single-product.php:46
+msgid "Related Products"
+msgstr ""
+
+#: patterns/testimonial.php
+msgctxt "Pattern title"
+msgid "Testimonial"
+msgstr ""
+
+#: patterns/testimonial.php:11
+msgid "what our clients "
+msgstr ""
+
+#: patterns/testimonial.php:11
+msgid "say"
+msgstr ""
+
+#: patterns/testimonial.php:15
+msgid "Genuine stories of how our waste solutions create cleaner, greener communities."
+msgstr ""
+
+#: patterns/testimonial.php:26
+msgid "Ava Mitchell"
+msgstr ""
+
+#: patterns/testimonial.php:30
+#: patterns/testimonial.php:48
+#: patterns/testimonial.php:66
+#: patterns/testimonial.php:84
+#: patterns/testimonial.php:102
+msgid "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi. Vivamus ac efficitur elit, nec bibendum arcu."
+msgstr ""
+
+#: patterns/testimonial.php:44
+msgid "Rahul Desai"
+msgstr ""
+
+#: patterns/testimonial.php:62
+msgid "Claire Benson"
+msgstr ""
+
+#: patterns/testimonial.php:80
+msgid "Liam Chen"
+msgstr ""
+
+#: patterns/testimonial.php:98
+msgid "Sophia James"
+msgstr ""
+
+#: styles/aqua-green.json
+msgctxt "Style variation name"
+msgid "Aqua Green"
+msgstr ""
+
+#: styles/aqua-green.json
+#: styles/brown.json
+#: styles/ocean-blue.json
+#: styles/rich-green.json
+#: styles/vibrant-blue.json
+#: styles/vivid-purple.json
+#: theme.json
+msgctxt "Color name"
+msgid "Base"
+msgstr ""
+
+#: styles/aqua-green.json
+#: styles/brown.json
+#: styles/ocean-blue.json
+#: styles/rich-green.json
+#: styles/vibrant-blue.json
+#: styles/vivid-purple.json
+#: theme.json
+msgctxt "Color name"
+msgid "Primary"
+msgstr ""
+
+#: styles/aqua-green.json
+#: styles/brown.json
+#: styles/ocean-blue.json
+#: styles/rich-green.json
+#: styles/vibrant-blue.json
+#: styles/vivid-purple.json
+#: theme.json
+msgctxt "Color name"
+msgid "Secondary"
+msgstr ""
+
+#: styles/aqua-green.json
+#: styles/brown.json
+#: styles/ocean-blue.json
+#: styles/rich-green.json
+#: styles/vibrant-blue.json
+#: styles/vivid-purple.json
+#: theme.json
+msgctxt "Color name"
+msgid "Primary Light"
+msgstr ""
+
+#: styles/aqua-green.json
+#: styles/brown.json
+#: styles/ocean-blue.json
+#: styles/rich-green.json
+#: styles/vibrant-blue.json
+#: styles/vivid-purple.json
+#: theme.json
+msgctxt "Color name"
+msgid "Footer Background"
+msgstr ""
+
+#: styles/aqua-green.json
+#: styles/brown.json
+#: styles/ocean-blue.json
+#: styles/rich-green.json
+#: styles/vibrant-blue.json
+#: styles/vivid-purple.json
+#: theme.json
+msgctxt "Color name"
+msgid "Section Background"
+msgstr ""
+
+#: styles/aqua-green.json
+#: styles/brown.json
+#: styles/ocean-blue.json
+#: styles/rich-green.json
+#: styles/vibrant-blue.json
+#: styles/vivid-purple.json
+#: theme.json
+msgctxt "Color name"
+msgid "Headings"
+msgstr ""
+
+#: styles/aqua-green.json
+#: styles/brown.json
+#: styles/ocean-blue.json
+#: styles/rich-green.json
+#: styles/vibrant-blue.json
+#: styles/vivid-purple.json
+#: theme.json
+msgctxt "Color name"
+msgid "Background"
+msgstr ""
+
+#: styles/aqua-green.json
+#: styles/brown.json
+#: styles/ocean-blue.json
+#: styles/rich-green.json
+#: styles/vibrant-blue.json
+#: styles/vivid-purple.json
+#: theme.json
+msgctxt "Color name"
+msgid "Border Color"
+msgstr ""
+
+#: styles/aqua-green.json
+#: styles/brown.json
+#: styles/ocean-blue.json
+#: styles/rich-green.json
+#: styles/vibrant-blue.json
+#: styles/vivid-purple.json
+#: theme.json
+msgctxt "Color name"
+msgid "Sidebar Shadow Color"
+msgstr ""
+
+#: styles/brown.json
+msgctxt "Style variation name"
+msgid "Brown"
+msgstr ""
+
+#: styles/ocean-blue.json
+msgctxt "Style variation name"
+msgid "Ocean Blue"
+msgstr ""
+
+#: styles/rich-green.json
+msgctxt "Style variation name"
+msgid "Rich Green"
+msgstr ""
+
+#: styles/vibrant-blue.json
+msgctxt "Style variation name"
+msgid "Vibrant Blue"
+msgstr ""
+
+#: styles/vivid-purple.json
+msgctxt "Style variation name"
+msgid "Vivid Purple"
+msgstr ""
+
+#: theme.json
+msgctxt "Style variation name"
+msgid "Lite"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal heading to base left"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal heading to base right"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal base to heading"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal heading to base"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal heading to primary left"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal heading to primary right"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal primary to heading"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Diagonal heading to primary"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Inter"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Lora"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "lato"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Poppins"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Body Text"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Regular"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Big"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Huge"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Gigantic"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Banner Title"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Sidebar"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Grid Layout(Archieve posts)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Left Sidebar(Archieve posts)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Right Sidebar(Archieve posts)"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page Left Sidebar"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page Right Sidebar"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page Without Header Image"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Post Left Sidebar"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Post No Sidebar"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Post Without Header Image"
+msgstr ""
